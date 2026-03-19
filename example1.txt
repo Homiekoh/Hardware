@@ -1,0 +1,11 @@
+banana
+bread
+eggs
+avocado
+gym
+coding
+python
+blockchain
+bool
+self
+innit
