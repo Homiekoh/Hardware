@@ -9,3 +9,7 @@ blockchain
 bool
 self
 innit
+sleep
+hustle
+dev
+robotics
