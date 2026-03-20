@@ -9,4 +9,3 @@ blockchain
 bool
 self
 innit
-scoot
