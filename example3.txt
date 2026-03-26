@@ -1,1 +1,5 @@
 Blockchain development is where my heart lies, alongside Robotics.
+Currently reading "Mastering bitcoin: Programming the open Blockchain".
+Its a bit of an overload as I'm still learning Solidity and Smart Contract development, but it is what it is
+Oh did I add my little hardware thingy I got going on as well? Been using python script to interract with raspi.
+Pretty basic though, just leds for now but its nice.
